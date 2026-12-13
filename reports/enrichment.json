@@ -1,0 +1,71 @@
+{
+  "provider": "mock",
+  "returns": {
+    "COST": 0.716,
+    "AMZN": 0.0937,
+    "NFLX": 0.064,
+    "MSFT": 0.0033,
+    "AAPL": -0.0164,
+    "META": -0.0243,
+    "NVDA": -0.073,
+    "AVGO": -0.1298,
+    "GOOGL": -0.2335,
+    "TSLA": -0.3935
+  },
+  "enrichment": {
+    "insights": [
+      {
+        "ticker": "COST",
+        "sector": "Consumer Staples",
+        "thesis": "COST moved +71.60% over the six-month window; the note describes direction, not a forecast."
+      },
+      {
+        "ticker": "AMZN",
+        "sector": "Consumer Discretionary",
+        "thesis": "AMZN moved +9.37% over the six-month window; the note describes direction, not a forecast."
+      },
+      {
+        "ticker": "NFLX",
+        "sector": "Communication Services",
+        "thesis": "NFLX moved +6.40% over the six-month window; the note describes direction, not a forecast."
+      },
+      {
+        "ticker": "MSFT",
+        "sector": "Technology",
+        "thesis": "MSFT moved +0.33% over the six-month window; the note describes direction, not a forecast."
+      },
+      {
+        "ticker": "AAPL",
+        "sector": "Technology",
+        "thesis": "AAPL moved -1.64% over the six-month window; the note describes direction, not a forecast."
+      },
+      {
+        "ticker": "META",
+        "sector": "Communication Services",
+        "thesis": "META moved -2.43% over the six-month window; the note describes direction, not a forecast."
+      },
+      {
+        "ticker": "NVDA",
+        "sector": "Technology",
+        "thesis": "NVDA moved -7.30% over the six-month window; the note describes direction, not a forecast."
+      },
+      {
+        "ticker": "AVGO",
+        "sector": "Technology",
+        "thesis": "AVGO moved -12.98% over the six-month window; the note describes direction, not a forecast."
+      },
+      {
+        "ticker": "GOOGL",
+        "sector": "Communication Services",
+        "thesis": "GOOGL moved -23.35% over the six-month window; the note describes direction, not a forecast."
+      },
+      {
+        "ticker": "TSLA",
+        "sector": "Consumer Discretionary",
+        "thesis": "TSLA moved -39.35% over the six-month window; the note describes direction, not a forecast."
+      }
+    ],
+    "best_performer": "COST",
+    "rationale": "COST has the highest computed six-month return at +71.60%."
+  }
+}
