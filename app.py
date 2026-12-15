@@ -19,7 +19,7 @@ import enrich  # noqa: E402
 import ui  # noqa: E402
 import weblab  # noqa: E402
 
-REPO = "https://github.com/Irfandroid/ai-lab-stock-enrichment"
+REPO = "https://github.com/Irfandroid/stock-enrichment"
 
 
 @lru_cache(maxsize=1)

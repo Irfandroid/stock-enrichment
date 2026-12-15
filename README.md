@@ -28,4 +28,4 @@ pytest -q
 | Offline provider | mock server |
 | Schema | Pydantic |
 
-Part of [AI Portfolio Lab](https://github.com/Irfandroid/ai-portfolio-lab). MIT licensed.
+MIT licensed.
